@@ -39,7 +39,7 @@ const BookingModal = ({open,handleClose,booking,date}) => {
         date:date.toLocaleDateString()
       }
       // console.log(appointments)
-      fetch('http://localhost:5000/appointments', {
+      fetch('https://doctor-backend.onrender.com/appointments', {
         method:'post',
         headers:{
           'content-type':'application/json'

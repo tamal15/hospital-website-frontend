@@ -22,7 +22,7 @@ const UpdateBookingAdmin = () => {
     // }
 
     useEffect(()=>{
-        fetch('http://localhost:5000/applyicu')
+        fetch('https://doctor-backend.onrender.com/applyicu')
         .then(res=>res.json())
         .then(data=>{
             setOrder(data)
@@ -30,7 +30,7 @@ const UpdateBookingAdmin = () => {
     },[])
 
     const handleUpdate = (id) => {
-      fetch(`http://localhost:5000/StatusUpdatesicu/${id}`, {
+      fetch(`https://doctor-backend.onrender.com/StatusUpdatesicu/${id}`, {
           method: "PUT",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({ statu}),

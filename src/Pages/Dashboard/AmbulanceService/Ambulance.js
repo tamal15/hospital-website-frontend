@@ -17,7 +17,7 @@ const Ambulance = () => {
         // data.status = 'Pending'
      
 
-        fetch("http://localhost:5000/PostAmbulance", {
+        fetch("https://doctor-backend.onrender.com/PostAmbulance", {
             method: "POST",
             headers: { "content-type": "application/json" },
             body: JSON.stringify(data),

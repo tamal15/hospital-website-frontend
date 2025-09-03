@@ -43,7 +43,7 @@ const IcuModal = ({open,handleClose,booking,date}) => {
         date:date.toLocaleDateString()
       }
       // console.log(appointments)
-      fetch('http://localhost:5000/service', {
+      fetch('https://doctor-backend.onrender.com/service', {
         method:'PUT',
         headers:{
           'content-type':'application/json'

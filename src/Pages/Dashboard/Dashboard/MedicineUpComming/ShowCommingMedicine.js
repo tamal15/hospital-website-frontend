@@ -29,7 +29,7 @@ const ShowCommingMedicine = () => {
     //   },[])
 
     useEffect(() => {
-        fetch('http://localhost:5000/upMedicine')
+        fetch('https://doctor-backend.onrender.com/upMedicine')
             .then(res => res.json())
             // .then(data => setWork(data))
             .then(data=>{

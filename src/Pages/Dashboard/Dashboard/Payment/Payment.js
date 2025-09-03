@@ -14,7 +14,7 @@ const Payment = () => {
     const {price,patientName,serViceName}=payment;
 
     useEffect(()=>{
-       fetch(`http://localhost:5000/appointments/${appointmentId}`)
+       fetch(`https://doctor-backend.onrender.com/appointments/${appointmentId}`)
        .then(res=>res.json())
        .then(data=>setPayment(data))
     },[appointmentId])
@@ -28,7 +28,7 @@ const Payment = () => {
 
      }
       console.log(order);
-      fetch(`http://localhost:5000/init`, {
+      fetch(`https://doctor-backend.onrender.com/init`, {
         method:'POST',
         headers:{
           'content-type':'application/json'

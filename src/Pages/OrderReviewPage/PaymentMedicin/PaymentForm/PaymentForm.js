@@ -68,7 +68,7 @@ const handleClose = () => setOpen(false);
       status: "Pending",
     };
     axios
-      .post('http://localhost:5000/inits', paymentData)
+      .post('https://doctor-backend.onrender.com/inits', paymentData)
       .then((res) => {
         window.location.replace(res?.data);
         localStorage.removeItem('productCart');
@@ -87,7 +87,7 @@ const handleClose = () => setOpen(false);
   }, []);
 
   const fetchData = () => {
-    fetch('http://localhost:5000/postBuyer')
+    fetch('https://doctor-backend.onrender.com/postBuyer')
       .then(res => res.json())
       // .then(data => setWork(data))
       .then(data => {

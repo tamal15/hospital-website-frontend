@@ -10,7 +10,7 @@ const MakeAdmin = () => {
     const handleForm= e =>{
        const user={email}
 
-       fetch('http://localhost:5000/register/admin',{
+       fetch('https://doctor-backend.onrender.com/register/admin',{
            method:'PUT',
            headers:{
                'authorization':`Bearer ${token}`,

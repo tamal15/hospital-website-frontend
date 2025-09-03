@@ -17,7 +17,7 @@ const ManageOrgan = () => {
 
 
     useEffect(() => {
-        fetch(`http://localhost:5000/addOargans`)
+        fetch(`https://doctor-backend.onrender.com/addOargans`)
             .then((res) => res.json())
             .then((data) => setQuestions(data.allQuestions));
             // console.log(data)
@@ -31,7 +31,7 @@ const ManageOrgan = () => {
     const handleDelete=(id)=>{
         const proceed=window.confirm('are you sure, you want to delete');
         if(proceed){
-            fetch(`http://localhost:5000/deleteQuestion/${id}`,{
+            fetch(`https://doctor-backend.onrender.com/deleteQuestion/${id}`,{
                 method:'DELETE'
             })
             .then(res=>res.json())
@@ -51,7 +51,7 @@ const ManageOrgan = () => {
 // let value=question.drivelink;
 
     const handleUpdate = (id) => {
-        fetch(`http://localhost:5000/QuestionStatusUpdate/${id}`, {
+        fetch(`https://doctor-backend.onrender.com/QuestionStatusUpdate/${id}`, {
             method: "PUT",
             headers: { "content-type": "application/json" },
             body: JSON.stringify({ status }),

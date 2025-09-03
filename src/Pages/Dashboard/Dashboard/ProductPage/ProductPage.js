@@ -8,7 +8,7 @@ import './ProductPage.css'
 const ProductPage = () => {
     const [medicin, setMedicin] = useState([])
     useEffect(() => {
-        fetch('http://localhost:5000/user')
+        fetch('https://doctor-backend.onrender.com/user')
             .then(res => res.json())
             .then(data => setMedicin(data))
     }, [])

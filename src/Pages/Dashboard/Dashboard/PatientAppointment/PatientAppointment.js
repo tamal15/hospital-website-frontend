@@ -16,10 +16,10 @@ const PatientAppointment = ({date}) => {
     // const {date,email}=patient;
 
     useEffect(()=>{
-        // fetch('http://localhost:5000/patient')
+        // fetch('https://doctor-backend.onrender.com/patient')
         // .then(res=>res.json())
         // .then(data=>setPatient(data))
-        const url=`http://localhost:5000/patient?date=${date.toLocaleDateString()}`
+        const url=`https://doctor-backend.onrender.com/patient?date=${date.toLocaleDateString()}`
         fetch(url)
         .then(res=>res.json())
         .then(data=>setPatient(data));

@@ -99,20 +99,20 @@ const useFirebase=()=>{
 
     // databse admin value check 
     useEffect(()=>{
-     fetch(`http://localhost:5000/register/${user.email}`)
+     fetch(`https://doctor-backend.onrender.com/register/${user.email}`)
      .then(res=>res.json())
      .then(data=>setAdmin(data.admin))
     },[user.email])
 
 
     useEffect(()=>{
-     fetch(`http://localhost:5000/registers/${user.email}`)
+     fetch(`https://doctor-backend.onrender.com/registers/${user.email}`)
      .then(res=>res.json())
      .then(data=>setDoctor(data.doctor))
     },[user.email])
 
     useEffect(()=>{
-     fetch(`http://localhost:5000/registerss/${user.email}`)
+     fetch(`https://doctor-backend.onrender.com/registerss/${user.email}`)
      .then(res=>res.json())
      .then(data=>setHospital(data.hospital))
     },[user.email])
@@ -133,7 +133,7 @@ const useFirebase=()=>{
     //  user registration information (store to the database )
     const saveUserDatabase =(email,displayName,role,method) => {
       const user={email,displayName,role}
-      fetch('http://localhost:5000/register', {
+      fetch('https://doctor-backend.onrender.com/register', {
         method:method,
         headers:{
           'content-type':'application/json'

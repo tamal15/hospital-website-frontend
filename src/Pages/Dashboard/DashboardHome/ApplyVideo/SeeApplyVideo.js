@@ -38,7 +38,7 @@ const SeeApplyVideo = () => {
     //   },[])
 
     const fetchData = () => {
-      fetch(`http://localhost:5000/feedback/${user.email}`)
+      fetch(`https://doctor-backend.onrender.com/feedback/${user.email}`)
         .then(res => res.json())
         // .then(data => setWork(data))
         .then(data => {
@@ -59,7 +59,7 @@ const SeeApplyVideo = () => {
     }
     // update status 
     const handleUpdate = (id) => {
-        fetch(`http://localhost:5000/updateBook/${id}`, {
+        fetch(`https://doctor-backend.onrender.com/updateBook/${id}`, {
             method: "PUT",
             headers: { "content-type": "application/json" },
             body: JSON.stringify({ status}),

@@ -60,7 +60,7 @@ import { CartContext } from "../../Contextcart/CartContext";
     const [isFetched, setIsFetched] = useState(0);
   
     useEffect(() => {
-      fetch(`http://localhost:5000/IcuDetails/${id}`)
+      fetch(`https://doctor-backend.onrender.com/IcuDetails/${id}`)
         .then((res) => res.json())
         .then((data) => setBook(data));
     }, [id]);
@@ -76,7 +76,7 @@ import { CartContext } from "../../Contextcart/CartContext";
     const onSubmit = (data) => {
         console.log(data);
 
-        fetch("http://localhost:5000/review", {
+        fetch("https://doctor-backend.onrender.com/review", {
             method: "POST",
             headers: {
                 "content-type": "application/json",

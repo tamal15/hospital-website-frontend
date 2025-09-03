@@ -15,7 +15,7 @@ const ManageTable = (props) => {
 
 
     const handleUpdate = (id) => {
-        fetch(`http://localhost:5000/bloodStatusUpdate/${id}`, {
+        fetch(`https://doctor-backend.onrender.com/bloodStatusUpdate/${id}`, {
             method: "PUT",
             headers: { "content-type": "application/json" },
             body: JSON.stringify({ statu}),

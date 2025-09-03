@@ -109,7 +109,7 @@ const MedicinShowProduct = () => {
     // }, [type, year, code, page]);
 
     const fetchData = () => {
-      fetch('http://localhost:5000/adminMedicin')
+      fetch('https://doctor-backend.onrender.com/adminMedicin')
       .then(res => res.json())
       .then(data => {
           setQuestions(data.allQuestions)
@@ -128,7 +128,7 @@ const MedicinShowProduct = () => {
 
 
     useEffect(()=>{
-        fetch('http://localhost:5000/adminMedicin')
+        fetch('https://doctor-backend.onrender.com/adminMedicin')
         .then(res=>res.json())
         .then(data=>setModel(data.allQuestions))
     },[])
@@ -406,7 +406,7 @@ questions.length === 0 ?loading
                <Box sx={{ display: 'flex', justifyContent: '', marginBottom:"" }}>
                   
                   <NavLink
-                    to={`/Detailshow/${single._id}`}
+                    to={`/producDetails/${single._id}`}
                     className="details-showss"
                     style={{ textDecoration: "none", marginRight: "4px" }}
                   >

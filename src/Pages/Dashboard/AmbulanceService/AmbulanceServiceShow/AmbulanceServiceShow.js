@@ -81,7 +81,7 @@ const AmbulanceServiceShow = () => {
         setPage(data.selected);
     }
     const fetchData = () => {
-        fetch(`http://localhost:5000/branch?page=${page}&&division=${division}&&sizing=${sizing}&&warrenty=${warrenty}&&branch=${branch}&&material=${material}&&size=${size}`)
+        fetch(`https://doctor-backend.onrender.com/branch?page=${page}&&division=${division}&&sizing=${sizing}&&warrenty=${warrenty}&&branch=${branch}&&material=${material}&&size=${size}`)
         .then(res => res.json())
         .then(data => {
             setQuestions(data.allData)
@@ -154,7 +154,7 @@ const AmbulanceServiceShow = () => {
 
 
     useEffect(()=>{
-        fetch('http://localhost:5000/branch')
+        fetch('https://doctor-backend.onrender.com/branch')
         .then(res=>res.json())
         .then(data=>setModel(data.allData))
     },[])

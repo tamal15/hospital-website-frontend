@@ -19,7 +19,7 @@ const MyOrder = () => {
     const [rowsPerPage, setRowsPerPage] = React.useState(4);
 
     useEffect(()=>{
-        fetch(`http://localhost:5000/myOrder/${user?.email}`)
+        fetch(`https://doctor-backend.onrender.com/myOrder/${user?.email}`)
         .then(res=>res.json())
         .then(data=>{
             setOrder(data)

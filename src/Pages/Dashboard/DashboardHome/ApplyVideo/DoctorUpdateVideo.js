@@ -22,7 +22,7 @@ const DoctorUpdateVideo = () => {
     // }
 
     useEffect(()=>{
-        fetch('http://localhost:5000/applycall')
+        fetch('https://doctor-backend.onrender.com/applycall')
         .then(res=>res.json())
         .then(data=>{
             setOrder(data)
@@ -30,7 +30,7 @@ const DoctorUpdateVideo = () => {
     },[])
 
     const handleUpdate = (id) => {
-      fetch(`http://localhost:5000/buyerStatusUpdatess/${id}`, {
+      fetch(`https://doctor-backend.onrender.com/buyerStatusUpdatess/${id}`, {
           method: "PUT",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({ statu}),

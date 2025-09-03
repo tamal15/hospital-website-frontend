@@ -22,7 +22,7 @@ const AddDoctors = () => {
         // data.status = 'Pending'
      
 
-        fetch("http://localhost:5000/postdoctor", {
+        fetch("https://doctor-backend.onrender.com/postdoctor", {
             method: "POST",
             headers: { "content-type": "application/json" },
             body: JSON.stringify(data),

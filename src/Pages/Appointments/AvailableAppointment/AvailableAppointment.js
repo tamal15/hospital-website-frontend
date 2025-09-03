@@ -72,7 +72,7 @@ const AvailableAppointment = ({date}) => {
         setPage(data.selected);
     }
     const fetchData = () => {
-        fetch(`http://localhost:5000/getDoctors?page=${page}&&sizing=${sizing}&&size=${size}&&specialist=${specialist}`)
+        fetch(`https://doctor-backend.onrender.com/getDoctors?page=${page}&&sizing=${sizing}&&size=${size}&&specialist=${specialist}`)
         .then(res => res.json())
         .then(data => {
             setQuestions(data.allQuestions)
@@ -87,7 +87,7 @@ const AvailableAppointment = ({date}) => {
       }, [specialist, page,size,sizing,warrenty,material,size])
 
       useEffect(()=>{
-        fetch('http://localhost:5000/getDoctors')
+        fetch('https://doctor-backend.onrender.com/getDoctors')
         .then(res=>res.json())
         .then(data=>setModel(data.allQuestions))
     },[])

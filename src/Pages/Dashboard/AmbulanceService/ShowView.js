@@ -56,7 +56,7 @@ import { CartContext } from "../../../Contextcart/CartContext";
     const [isFetched, setIsFetched] = useState(0);
   
     useEffect(() => {
-      fetch(`http://localhost:5000/branch/${id}`)
+      fetch(`https://doctor-backend.onrender.com/branch/${id}`)
         .then((res) => res.json())
         .then((data) => {
             setBook(data.services)

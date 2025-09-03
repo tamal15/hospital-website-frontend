@@ -39,7 +39,7 @@ const UserSeeBook = () => {
     //   },[])
 
     const fetchData = () => {
-      fetch(`http://localhost:5000/applyicu/${user?.email}`)
+      fetch(`https://doctor-backend.onrender.com/applyicu/${user?.email}`)
         .then(res => res.json())
         // .then(data => setWork(data))
         .then(data => {

@@ -6,7 +6,7 @@ const AppoinrmentToken = () => {
     const [token,setToken]=useState([])
 
     useEffect(()=>{
-        fetch('http://localhost:5000/init')
+        fetch('https://doctor-backend.onrender.com/init')
         .then(res=>res.json())
         .then(data=>{
             setToken(data)

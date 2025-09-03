@@ -16,7 +16,7 @@ const AddBlood = () => {
         data.status = 'Pending'
      
 
-        fetch("http://localhost:5000/newBlood", {
+        fetch("https://doctor-backend.onrender.com/newBlood", {
             method: "POST",
             headers: { "content-type": "application/json" },
             body: JSON.stringify(data),

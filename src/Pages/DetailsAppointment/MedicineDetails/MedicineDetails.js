@@ -63,7 +63,7 @@ import Footer from "../../Shared/Footer/Footer";
     const [isFetched, setIsFetched] = useState(0);
   
     useEffect(() => {
-      fetch(`http://localhost:5000/productssDetails/${id}`)
+      fetch(`https://doctor-backend.onrender.com/productssDetails/${id}`)
         .then((res) => res.json())
         .then((data) => setBook(data));
     }, [id]);
@@ -79,7 +79,7 @@ import Footer from "../../Shared/Footer/Footer";
     const onSubmit = (data) => {
         console.log(data);
 
-        fetch("http://localhost:5000/review", {
+        fetch("https://doctor-backend.onrender.com/review", {
             method: "POST",
             headers: {
                 "content-type": "application/json",

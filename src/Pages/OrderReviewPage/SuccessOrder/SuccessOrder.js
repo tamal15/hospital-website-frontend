@@ -20,7 +20,7 @@ const SuccessOrder = () => {
 
 
     useEffect(() => {
-        fetch(`http://localhost:5000/payorders/${id}`)
+        fetch(`https://doctor-backend.onrender.com/payorders/${id}`)
             .then(res => res.json())
             .then(data => {
                 setBook(data);

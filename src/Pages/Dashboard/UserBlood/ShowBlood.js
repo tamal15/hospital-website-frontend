@@ -12,7 +12,7 @@ const ShowBlood = () => {
 
     const [books, setBooks] = useState([]);
     useEffect(() => {
-        fetch('http://localhost:5000/getBlood')
+        fetch('https://doctor-backend.onrender.com/getBlood')
             .then(res => res.json())
             .then(data => setBooks(data))
     }, [])

@@ -17,7 +17,7 @@ const AmbulancePartUpload = () => {
       
         // data.status = 'Pending'
      
-        fetch(`http://localhost:5000/services`, {
+        fetch(`https://doctor-backend.onrender.com/services`, {
             method: "PUT",
             headers: { "content-type": "application/json" },
             body: JSON.stringify(data),

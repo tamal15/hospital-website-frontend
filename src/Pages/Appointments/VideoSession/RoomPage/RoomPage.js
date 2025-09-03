@@ -11,8 +11,8 @@ const RoomPage = () => {
 
 
     const myMeeting=async (element) =>{
-        const appID = 652743368 ;
-        const serverSecret = "2766dc184603888f1d03771fb6269aa8";
+        const appID = 1639526062 ;
+        const serverSecret = "4751e53c903286d2cdb73486d1a6dd1b";
         const kitToken= ZegoUIKitPrebuilt.generateKitTokenForTest(
             appID,
             serverSecret,

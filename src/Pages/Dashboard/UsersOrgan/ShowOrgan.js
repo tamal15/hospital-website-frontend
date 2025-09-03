@@ -9,7 +9,7 @@ const ShowOrgan = () => {
 
     const [books, setBooks] = useState([]);
     useEffect(() => {
-        fetch('http://localhost:5000/getOrgan')
+        fetch('https://doctor-backend.onrender.com/getOrgan')
             .then(res => res.json())
             .then(data => setBooks(data))
     }, [])

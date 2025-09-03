@@ -15,7 +15,7 @@ const DeshboardAppointment = ({date}) => {
     const [userAppointment,setUserAppointment]=useState([])
 
     useEffect(()=>{
-        const url=`http://localhost:5000/appointments?email=${user.email}&date=${date.toLocaleDateString()}`
+        const url=`https://doctor-backend.onrender.com/appointments?email=${user.email}&date=${date.toLocaleDateString()}`
         fetch(url)
         .then(res=>res.json())
         .then(data=>{

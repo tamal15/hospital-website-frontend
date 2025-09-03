@@ -8,7 +8,7 @@ const AddProduct = () => {
     const onSubmit= (data) =>{
         console.log(data)
       
-        axios.post('http://localhost:5000/user',data)
+        axios.post('https://doctor-backend.onrender.com/user',data)
       .then(res=>{
         //   console.log(res)
            if(res.data.insertedId){

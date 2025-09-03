@@ -16,7 +16,7 @@ const BloodDonate = () => {
     const [questions, setQuestions] = useState([])
 
     useEffect(() => {
-        fetch(`http://localhost:5000/newBlood/${user?.email}`)
+        fetch(`https://doctor-backend.onrender.com/newBlood/${user?.email}`)
             .then((res) => res.json())
             .then((data) => {
                 console.log(data)
@@ -28,7 +28,7 @@ const BloodDonate = () => {
     const handleDelete=(id)=>{
         const proceed=window.confirm('are you sure, you want to delete');
         if(proceed){
-            fetch(`http://localhost:5000/deleteQuestion/${id}`,{
+            fetch(`https://doctor-backend.onrender.com/deleteQuestion/${id}`,{
                 method:'DELETE'
             })
             .then(res=>res.json())

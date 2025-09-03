@@ -74,7 +74,7 @@ const IcuData = ({date}) => {
         setPage(data.selected);
     }
     const fetchData = () => {
-        fetch(`http://localhost:5000/getIcu?page=${page}&&sizing=${sizing}&&size=${size}&&division=${division}`)
+        fetch(`https://doctor-backend.onrender.com/getIcu?page=${page}&&sizing=${sizing}&&size=${size}&&division=${division}`)
         .then(res => res.json())
         .then(data => {
             setQuestions(data.allQuestions)
@@ -89,7 +89,7 @@ const IcuData = ({date}) => {
       }, [division, page,size,sizing,warrenty,material,size])
 
       useEffect(()=>{
-        fetch('http://localhost:5000/getIcu')
+        fetch('https://doctor-backend.onrender.com/getIcu')
         .then(res=>res.json())
         .then(data=>setModel(data.allQuestions))
     },[])

@@ -14,7 +14,7 @@ const IcuBookSee = () => {
 
     const [books, setBooks] = useState([]);
     useEffect(() => {
-        fetch('http://localhost:5000/geticuBook')
+        fetch('https://doctor-backend.onrender.com/geticuBook')
             .then(res => res.json())
             .then(data => setBooks(data))
     }, [])

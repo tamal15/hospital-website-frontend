@@ -16,7 +16,7 @@ const MedicinUpload = () => {
         // data.status = 'Pending'
      
 
-        fetch("http://localhost:5000/postadminProduct", {
+        fetch("https://doctor-backend.onrender.com/postadminProduct", {
             method: "POST",
             headers: { "content-type": "application/json" },
             body: JSON.stringify(data),

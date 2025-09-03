@@ -35,7 +35,7 @@ const AmbulanceShow = () => {
 
    
         useEffect(()=>{
-            fetch('http://localhost:5000/PostAmbulance')
+            fetch('https://doctor-backend.onrender.com/PostAmbulance')
             .then(res=>res.json())
             .then(data=>setModel(data))
         },[])
